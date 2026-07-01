@@ -1,0 +1,33 @@
+{
+  "name": "headless-blog-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fully static Next.js blog frontend for the headless CMS backend. Built for SEO: Article schema, canonical tags, auto sitemap/RSS, social metadata, and 100 Lighthouse scores.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve@latest out",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "next-mdx-remote": "^5.0.0",
+    "remark-gfm": "^4.0.0",
+    "unist-util-visit": "^5.0.0",
+    "hast-util-to-string": "^3.0.0",
+    "@fontsource/space-grotesk": "^5.2.10",
+    "@fontsource/inter": "^5.2.8",
+    "@fontsource/ibm-plex-mono": "^5.2.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.13",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.39",
+    "tailwindcss": "^3.4.4"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
